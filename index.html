@@ -4,6 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Conocimiento del Medio · Exámenes de práctica</title>
+<meta name="description" content="Exámenes de práctica de Conocimiento del Medio para 5.º y 6.º de Primaria.">
+<meta name="theme-color" content="#087f6c" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1a1a" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Repaso Medio">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:wght@400;600;800&display=swap" media="print" onload="this.media='all'">
 <style>
@@ -136,6 +146,9 @@ details.card[open] summary{margin-bottom:14px}
 .who>span{min-width:0;overflow-wrap:anywhere;line-height:1.3}
 .av{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;font:600 1rem var(--fd);font-style:normal;background:hsl(var(--h) 60% 86%);color:hsl(var(--h) 55% 22%)}
 .meta{color:var(--mut);font-weight:600;font-size:.92rem}
+.inst{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px max(16px,calc((100% - 720px)/2));background:var(--acc-soft);color:var(--acc-t);font-weight:600;font-size:.95rem}
+.inst .sm{white-space:nowrap}
+.inst .acts{flex-wrap:nowrap;flex-basis:auto}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -143,8 +156,9 @@ details.card[open] summary{margin-bottom:14px}
 <div class="cc"><a href="https://aalogar335-cloud.github.io/repasoconolabarrosa/">Repaso Conocimiento del medio</a> © 2026 by <a href="https://example.com">Andrés Alonso</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nd.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"></div>
 <header><div class="brand"><span class="logo" aria-hidden="true">🌍</span>Conocimiento del Medio</div><nav id="nav" hidden>
 <button data-go="profe" hidden>Mis alumnos</button><button data-go="lista">Exámenes</button><button data-go="res">Mis resultados</button><button data-go="out">Salir</button></nav></header>
+<div id="inst" class="inst" hidden></div>
 <main id="app"></main>
-<footer>Versión 6</footer>
+<footer>Versión 6.1</footer>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <script>
@@ -401,6 +415,27 @@ async function vistaResultados() {
   ${data.map((a, i) => tileIntento(a, `data-i="${i}"`, i)).join('')}`;
   app.querySelectorAll('[data-i]').forEach(b => b.onclick = () => vistaRevision(data[b.dataset.i]));
 }
+
+/* ---------- Instalar como aplicación ---------- */
+let promptInst = null;
+const esStandalone = () => (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+const esIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+function bannerInstalar() {
+  const b = $('#inst'); if (!b) return;
+  let oculto = false; try { oculto = localStorage.getItem('instOculto') === '1'; } catch (e) {}
+  if (esStandalone() || oculto) { b.hidden = true; return; }
+  if (promptInst) b.innerHTML = '<span>📲 Instala la app en tu móvil</span><span class="acts"><button class="sm pri" id="instSi">Instalar</button><button class="sm" id="instNo" aria-label="Cerrar">✕</button></span>';
+  else if (esIOS) b.innerHTML = '<span>📲 Para instalar la app, pulsa <b>Compartir</b> y luego <b>«Añadir a pantalla de inicio»</b>.</span><button class="sm" id="instNo" aria-label="Cerrar">✕</button>';
+  else { b.hidden = true; return; }
+  b.hidden = false;
+  const si = $('#instSi');
+  if (si) si.onclick = async () => { promptInst.prompt(); try { await promptInst.userChoice; } catch (e) {} promptInst = null; b.hidden = true; };
+  $('#instNo').onclick = () => { b.hidden = true; try { localStorage.setItem('instOculto', '1'); } catch (e) {} };
+}
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); promptInst = e; bannerInstalar(); });
+window.addEventListener('appinstalled', () => { promptInst = null; const b = $('#inst'); if (b) b.hidden = true; });
+bannerInstalar();
+if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 
 /* ---------- Inicio ---------- */
 if (SUPABASE_URL.startsWith('PEGA')) { app.innerHTML = '<p class="err">Falta configurar SUPABASE_URL y SUPABASE_KEY al principio del archivo.</p>'; }
