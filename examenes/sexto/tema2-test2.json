@@ -1,0 +1,107 @@
+{
+  "id": "tema2-test2",
+  "titulo": "Tema 2: La respiración, la circulación y la excreción (Test, modelo 2)",
+  "test": [
+    {
+      "pregunta": "¿Cómo se llama el tubo formado por anillos unidos entre sí por el que pasa el aire?",
+      "opciones": [
+        "La tráquea.",
+        "La laringe.",
+        "El bronquiolo."
+      ],
+      "correcta": 0,
+      "explicacion": "La tráquea es un tubo formado por anillos unidos entre sí."
+    },
+    {
+      "pregunta": "¿Qué músculo separa el tórax del abdomen?",
+      "opciones": [
+        "Los músculos intercostales.",
+        "El diafragma.",
+        "El esternón."
+      ],
+      "correcta": 1,
+      "explicacion": "En los movimientos respiratorios participa el diafragma, que separa el tórax del abdomen."
+    },
+    {
+      "pregunta": "¿Qué cavidades hay en el interior de la nariz?",
+      "opciones": [
+        "Los alveolos.",
+        "Los bronquiolos.",
+        "Las fosas nasales."
+      ],
+      "correcta": 2,
+      "explicacion": "En el interior de la nariz hay dos cavidades llamadas fosas nasales."
+    },
+    {
+      "pregunta": "¿Qué son los capilares sanguíneos?",
+      "opciones": [
+        "Los vasos sanguíneos más delgados.",
+        "Las cavidades del corazón.",
+        "Las células de la sangre."
+      ],
+      "correcta": 0,
+      "explicacion": "Los capilares son los vasos más delgados del aparato circulatorio y se encuentran entre las arterias y las venas."
+    },
+    {
+      "pregunta": "¿A qué cavidad del corazón llegan las venas cavas?",
+      "opciones": [
+        "A la aurícula derecha.",
+        "A la aurícula izquierda.",
+        "Al ventrículo derecho."
+      ],
+      "correcta": 0,
+      "explicacion": "Las venas cavas llegan a la aurícula derecha con sangre rica en dióxido de carbono."
+    },
+    {
+      "pregunta": "¿Qué arteria sale del ventrículo izquierdo?",
+      "opciones": [
+        "La arteria pulmonar.",
+        "La aorta.",
+        "Las venas cavas."
+      ],
+      "correcta": 1,
+      "explicacion": "Del ventrículo izquierdo sale la arteria aorta y del derecho, la arteria pulmonar."
+    },
+    {
+      "pregunta": "¿Cuál es la función de las plaquetas?",
+      "opciones": [
+        "Taponar los vasos sanguíneos cuando hay una herida.",
+        "Combatir las infecciones.",
+        "Transportar el oxígeno."
+      ],
+      "correcta": 0,
+      "explicacion": "Las plaquetas son fragmentos de células que tapan los vasos sanguíneos para evitar el sangrado."
+    },
+    {
+      "pregunta": "¿Dónde se almacena la orina?",
+      "opciones": [
+        "En los riñones.",
+        "En los uréteres.",
+        "En la vejiga."
+      ],
+      "correcta": 2,
+      "explicacion": "En la vejiga urinaria se almacena la orina que se forma en los riñones."
+    },
+    {
+      "pregunta": "¿Dónde se produce el sudor?",
+      "opciones": [
+        "En los riñones.",
+        "En las glándulas sudoríparas de la piel.",
+        "En el hígado."
+      ],
+      "correcta": 1,
+      "explicacion": "La piel tiene glándulas sudoríparas en las que se produce el sudor."
+    },
+    {
+      "pregunta": "¿Qué ayuda a eliminar el moco y a hidratar las vías respiratorias?",
+      "opciones": [
+        "Beber agua.",
+        "Añadir mucha sal a las comidas.",
+        "Tomar bebidas azucaradas."
+      ],
+      "correcta": 0,
+      "explicacion": "Beber agua ayuda a eliminar el moco e hidrata las vías respiratorias; además, favorece la formación de orina."
+    }
+  ],
+  "desarrollo": []
+}

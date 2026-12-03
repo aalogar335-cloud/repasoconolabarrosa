@@ -1,0 +1,107 @@
+{
+  "id": "tema2-test1",
+  "titulo": "Tema 2: La respiración, la circulación y la excreción (Test, modelo 1)",
+  "test": [
+    {
+      "pregunta": "¿Qué conducto es común al aparato respiratorio y al aparato digestivo?",
+      "opciones": [
+        "La faringe.",
+        "La tráquea.",
+        "La laringe."
+      ],
+      "correcta": 0,
+      "explicacion": "La faringe es un conducto común al aparato respiratorio y al digestivo."
+    },
+    {
+      "pregunta": "¿Dónde están las cuerdas vocales?",
+      "opciones": [
+        "En la faringe.",
+        "En la laringe.",
+        "En la tráquea."
+      ],
+      "correcta": 1,
+      "explicacion": "En la laringe están las cuerdas vocales, que vibran al pasar el aire y producen los sonidos de la voz."
+    },
+    {
+      "pregunta": "¿Qué ocurre durante la inspiración?",
+      "opciones": [
+        "El aire entra en los pulmones y estos se expanden.",
+        "El aire sale de los pulmones.",
+        "Los pulmones se comprimen."
+      ],
+      "correcta": 0,
+      "explicacion": "Al inspirar, la caja torácica se expande y con ella también se expanden los pulmones."
+    },
+    {
+      "pregunta": "¿Cómo se llaman las células de la sangre que transportan el oxígeno?",
+      "opciones": [
+        "Glóbulos blancos.",
+        "Plaquetas.",
+        "Glóbulos rojos."
+      ],
+      "correcta": 2,
+      "explicacion": "Los glóbulos rojos, también llamados eritrocitos, tienen la función de transportar el oxígeno."
+    },
+    {
+      "pregunta": "¿Qué vasos sanguíneos conducen la sangre desde el corazón al resto del cuerpo?",
+      "opciones": [
+        "Las arterias.",
+        "Las venas.",
+        "Los capilares."
+      ],
+      "correcta": 0,
+      "explicacion": "Las arterias son los vasos que conducen la sangre desde el corazón al resto del cuerpo."
+    },
+    {
+      "pregunta": "La sangre que llega de los pulmones a la aurícula izquierda es rica en…",
+      "opciones": [
+        "oxígeno.",
+        "dióxido de carbono.",
+        "sustancias de desecho."
+      ],
+      "correcta": 0,
+      "explicacion": "En los pulmones la sangre toma oxígeno y cede dióxido de carbono, y regresa por las venas pulmonares a la aurícula izquierda."
+    },
+    {
+      "pregunta": "¿Qué órganos forman la orina?",
+      "opciones": [
+        "La vejiga.",
+        "Los riñones.",
+        "Los uréteres."
+      ],
+      "correcta": 1,
+      "explicacion": "En los riñones se forma la orina."
+    },
+    {
+      "pregunta": "¿Por qué conductos desciende la orina desde los riñones hasta la vejiga?",
+      "opciones": [
+        "Por los uréteres.",
+        "Por la uretra.",
+        "Por las venas cavas."
+      ],
+      "correcta": 0,
+      "explicacion": "Los uréteres son dos conductos por los que la orina desciende desde cada riñón hasta la vejiga."
+    },
+    {
+      "pregunta": "¿Qué enfermedad grave puede originar el humo del tabaco en los pulmones?",
+      "opciones": [
+        "Las caries.",
+        "El estreñimiento.",
+        "El cáncer de pulmón."
+      ],
+      "correcta": 2,
+      "explicacion": "El humo del tabaco irrita e inflama las vías respiratorias y los pulmones y origina enfermedades graves como el cáncer de pulmón."
+    },
+    {
+      "pregunta": "¿Qué es una droga?",
+      "opciones": [
+        "Una sustancia que actúa sobre el cerebro y lo altera.",
+        "Un alimento con muchas grasas.",
+        "Un tipo de vitamina."
+      ],
+      "correcta": 0,
+      "explicacion": "Las drogas son sustancias que actúan sobre nuestro cerebro y lo alteran, pero también dañan otros órganos."
+    }
+  ],
+  "desarrollo": []
+}

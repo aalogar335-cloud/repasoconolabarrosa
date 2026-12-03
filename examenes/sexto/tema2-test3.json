@@ -1,0 +1,107 @@
+{
+  "id": "tema2-test3",
+  "titulo": "Tema 2: La respiración, la circulación y la excreción (Test, modelo 3)",
+  "test": [
+    {
+      "pregunta": "¿Dónde se encuentran los pulmones?",
+      "opciones": [
+        "En el abdomen.",
+        "Dentro de la caja torácica.",
+        "En la cabeza."
+      ],
+      "correcta": 1,
+      "explicacion": "Los pulmones están en el tórax, dentro de la caja torácica, formada por las costillas, el esternón y la columna vertebral."
+    },
+    {
+      "pregunta": "¿Qué ocurre durante la espiración?",
+      "opciones": [
+        "El espacio de la caja torácica se reduce y los pulmones se comprimen.",
+        "La caja torácica se expande.",
+        "El aire entra en los pulmones."
+      ],
+      "correcta": 0,
+      "explicacion": "Al espirar, el espacio de la caja torácica se reduce, los pulmones se comprimen y el aire sale."
+    },
+    {
+      "pregunta": "Tras el intercambio de gases en los pulmones, la sangre…",
+      "opciones": [
+        "tiene más oxígeno y menos dióxido de carbono.",
+        "tiene menos oxígeno y más dióxido de carbono.",
+        "tiene la misma cantidad de oxígeno que antes."
+      ],
+      "correcta": 0,
+      "explicacion": "Tras el intercambio gaseoso aumenta el oxígeno y disminuye el dióxido de carbono en la sangre."
+    },
+    {
+      "pregunta": "¿Qué son las venas?",
+      "opciones": [
+        "Los vasos que conducen la sangre desde todas las partes del cuerpo hacia el corazón.",
+        "Los vasos que conducen la sangre desde el corazón al resto del cuerpo.",
+        "Las cavidades inferiores del corazón."
+      ],
+      "correcta": 0,
+      "explicacion": "Las venas conducen la sangre hacia el corazón y llegan a las aurículas."
+    },
+    {
+      "pregunta": "¿Cómo se llaman también los glóbulos blancos?",
+      "opciones": [
+        "Eritrocitos.",
+        "Plaquetas.",
+        "Leucocitos."
+      ],
+      "correcta": 2,
+      "explicacion": "Los glóbulos blancos, también llamados leucocitos, son células de defensa."
+    },
+    {
+      "pregunta": "¿Qué permite el paso de la sangre solo desde la aurícula al ventrículo?",
+      "opciones": [
+        "La válvula.",
+        "El tabique.",
+        "La arteria."
+      ],
+      "correcta": 0,
+      "explicacion": "Entre cada aurícula y su ventrículo hay una válvula que solo permite el paso de sangre de la aurícula al ventrículo."
+    },
+    {
+      "pregunta": "¿Qué vaso sanguíneo lleva la sangre desde el ventrículo derecho hasta los pulmones?",
+      "opciones": [
+        "La vena pulmonar.",
+        "La arteria pulmonar.",
+        "La arteria aorta."
+      ],
+      "correcta": 1,
+      "explicacion": "El ventrículo derecho bombea la sangre hacia la arteria pulmonar, que la lleva a los pulmones."
+    },
+    {
+      "pregunta": "¿Qué forma tienen los riñones?",
+      "opciones": [
+        "De alubia.",
+        "De bolsa.",
+        "De tubo."
+      ],
+      "correcta": 0,
+      "explicacion": "Los riñones son dos órganos con forma de alubia, situados en la parte posterior del abdomen."
+    },
+    {
+      "pregunta": "¿Qué órgano, además de producir bilis, tiene una función excretora?",
+      "opciones": [
+        "El hígado.",
+        "El páncreas.",
+        "El estómago."
+      ],
+      "correcta": 0,
+      "explicacion": "El hígado participa en la eliminación de algunas sustancias, como ciertos fármacos o el alcohol."
+    },
+    {
+      "pregunta": "¿Qué droga legal provoca, si se consume de forma continuada, enfermedades del hígado?",
+      "opciones": [
+        "El alcohol.",
+        "El tabaco.",
+        "La cocaína."
+      ],
+      "correcta": 0,
+      "explicacion": "El consumo continuado de alcohol provoca enfermedades del hígado, del corazón y de otros órganos."
+    }
+  ],
+  "desarrollo": []
+}

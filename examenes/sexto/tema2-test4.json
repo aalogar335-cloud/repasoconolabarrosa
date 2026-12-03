@@ -1,0 +1,107 @@
+{
+  "id": "tema2-test4",
+  "titulo": "Tema 2: La respiración, la circulación y la excreción (Test, modelo 4)",
+  "test": [
+    {
+      "pregunta": "¿Para qué sirve el oxígeno que obtenemos al respirar?",
+      "opciones": [
+        "Para que las células obtengan energía.",
+        "Para formar la orina.",
+        "Para fabricar plaquetas."
+      ],
+      "correcta": 0,
+      "explicacion": "El objetivo de la respiración es conseguir oxígeno para que las células puedan obtener energía."
+    },
+    {
+      "pregunta": "¿Dónde se localiza el corazón?",
+      "opciones": [
+        "En la caja torácica, entre los pulmones.",
+        "En el abdomen.",
+        "En el cuello."
+      ],
+      "correcta": 0,
+      "explicacion": "El corazón está en la caja torácica, entre los pulmones."
+    },
+    {
+      "pregunta": "¿Qué contiene sobre todo el plasma?",
+      "opciones": [
+        "Agua.",
+        "Oxígeno.",
+        "Células."
+      ],
+      "correcta": 0,
+      "explicacion": "El plasma es la parte líquida de la sangre y contiene sobre todo agua."
+    },
+    {
+      "pregunta": "¿Cómo se llaman las venas que llevan sangre con oxígeno a la aurícula izquierda?",
+      "opciones": [
+        "Venas cavas.",
+        "Venas pulmonares.",
+        "Arterias pulmonares."
+      ],
+      "correcta": 1,
+      "explicacion": "Desde los pulmones, la sangre con oxígeno regresa por las venas pulmonares a la aurícula izquierda."
+    },
+    {
+      "pregunta": "¿Por dónde no pasa la sangre en la circulación general?",
+      "opciones": [
+        "Por el cerebro.",
+        "Por los riñones.",
+        "Por los pulmones."
+      ],
+      "correcta": 2,
+      "explicacion": "En la circulación general la sangre pasa por todo el cuerpo, excepto por los pulmones."
+    },
+    {
+      "pregunta": "¿Qué impide el monóxido de carbono?",
+      "opciones": [
+        "Que los glóbulos rojos transporten oxígeno.",
+        "Que los glóbulos blancos combatan las infecciones.",
+        "Que las plaquetas taponen las heridas."
+      ],
+      "correcta": 0,
+      "explicacion": "El monóxido de carbono impide que los glóbulos rojos transporten oxígeno, y las células no reciben el que necesitan."
+    },
+    {
+      "pregunta": "¿Qué hacen los riñones con la sangre?",
+      "opciones": [
+        "La filtran: separan las sustancias útiles de los desechos.",
+        "La fabrican.",
+        "La almacenan."
+      ],
+      "correcta": 0,
+      "explicacion": "Los riñones actúan como filtros y separan las sustancias útiles de los desechos."
+    },
+    {
+      "pregunta": "¿Cómo se llama el conducto por el que sale la orina al exterior?",
+      "opciones": [
+        "El uréter.",
+        "La uretra.",
+        "La vejiga."
+      ],
+      "correcta": 1,
+      "explicacion": "La uretra es un conducto que sale de la vejiga y se comunica con el exterior."
+    },
+    {
+      "pregunta": "¿Qué gas se elimina por el aparato respiratorio como sustancia de desecho?",
+      "opciones": [
+        "El dióxido de carbono.",
+        "El oxígeno.",
+        "El hidrógeno."
+      ],
+      "correcta": 0,
+      "explicacion": "Tras el intercambio de gases, al espirar se elimina el aire rico en dióxido de carbono."
+    },
+    {
+      "pregunta": "La cocaína y la heroína son…",
+      "opciones": [
+        "drogas ilegales muy perjudiciales para la salud.",
+        "drogas legales que se venden sin control.",
+        "medicamentos que mejoran la respiración."
+      ],
+      "correcta": 0,
+      "explicacion": "Las drogas ilegales, como la cocaína, la heroína o el éxtasis, son muy perjudiciales para la salud."
+    }
+  ],
+  "desarrollo": []
+}

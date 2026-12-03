@@ -1,0 +1,47 @@
+{
+  "id": "tema2-des1",
+  "titulo": "Tema 2: La respiración, la circulación y la excreción (Desarrollo, modelo 1)",
+  "test": [],
+  "desarrollo": [
+    {
+      "pregunta": "Describe cómo son los pulmones.",
+      "respuesta_modelo": "Son dos órganos esponjosos de color rosado que se localizan en el tórax, dentro de la caja torácica (formada por las costillas, el esternón y la columna vertebral). Contienen en su interior muchos bronquiolos que terminan en pequeños saquitos llamados alveolos pulmonares, de paredes muy finas."
+    },
+    {
+      "pregunta": "Explica en qué consisten la inspiración y la espiración.",
+      "respuesta_modelo": "Inspiración: el aire entra en los pulmones; la caja torácica se expande y con ella también se expanden los pulmones. Espiración: el aire sale de los pulmones; el espacio de la caja torácica se reduce y los pulmones se comprimen."
+    },
+    {
+      "pregunta": "Describe el interior del corazón.",
+      "respuesta_modelo": "El corazón tiene cuatro cavidades: dos superiores, las aurículas, y dos inferiores, los ventrículos. Un tabique vertical lo divide por la mitad en una parte derecha (aurícula y ventrículo derechos) y una parte izquierda (aurícula y ventrículo izquierdos). Las aurículas se comunican con los ventrículos a través de válvulas."
+    },
+    {
+      "pregunta": "Enumera los componentes de la sangre e indica cuál es la función de cada uno de ellos.",
+      "respuesta_modelo": "Plasma: transporta nutrientes y otros productos, y en él están suspendidas las células de la sangre. Glóbulos rojos: transportan oxígeno. Glóbulos blancos: combaten las infecciones. Plaquetas: taponan los vasos sanguíneos si se lesionan, para evitar el sangrado."
+    },
+    {
+      "pregunta": "Describe el recorrido de la sangre en la circulación pulmonar.",
+      "respuesta_modelo": "Es el recorrido que hace la sangre entre el corazón y los pulmones. La sangre con dióxido de carbono llega a la aurícula derecha y pasa al ventrículo derecho, que la bombea hacia la arteria pulmonar. Esta la lleva a los pulmones, donde se produce el intercambio gaseoso: toma oxígeno y cede dióxido de carbono. Desde los pulmones, la sangre con oxígeno regresa por las venas pulmonares a la aurícula izquierda."
+    },
+    {
+      "pregunta": "Define qué es la excreción y por dónde se expulsan las sustancias de desecho.",
+      "respuesta_modelo": "La excreción es la eliminación de nuestro cuerpo de las sustancias perjudiciales o innecesarias que proceden, sobre todo, de la actividad de las células. Se expulsan a través de la orina, el sudor, la respiración y las heces."
+    },
+    {
+      "pregunta": "Describe cómo se forma la orina.",
+      "respuesta_modelo": "La circulación general lleva continuamente sangre a los riñones. Estos actúan como filtros y separan las sustancias útiles de los desechos. Los riñones retienen los desechos con una pequeña cantidad de agua y forman la orina, mientras que el resto de la sangre, ya limpia, regresa a la circulación."
+    },
+    {
+      "pregunta": "Indica por qué pasear o montar en bicicleta es saludable.",
+      "respuesta_modelo": "Porque resulta beneficioso para el corazón y los vasos sanguíneos, y si se hace al aire libre en un espacio natural, el aire que respiramos es más saludable. Además, favorece el paso de los alimentos por el tubo digestivo."
+    },
+    {
+      "pregunta": "Escribe qué significa ser adicto a una droga.",
+      "respuesta_modelo": "Significa que tenemos una necesidad incontrolable de consumir esa sustancia, a pesar de todos los problemas que causa."
+    },
+    {
+      "pregunta": "Explica qué efectos tiene el alcohol sobre la salud.",
+      "respuesta_modelo": "El alcohol deteriora muchos órganos. El consumo continuado provoca enfermedades del hígado, del corazón y de otros órganos, y se ha relacionado con diferentes cánceres. Además, llega al cerebro, altera su funcionamiento y favorece comportamientos irresponsables que ponen en peligro nuestra vida o la de los demás."
+    }
+  ]
+}

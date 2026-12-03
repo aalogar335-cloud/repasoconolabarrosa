@@ -1,0 +1,47 @@
+{
+  "id": "tema2-des4",
+  "titulo": "Tema 2: La respiración, la circulación y la excreción (Desarrollo, modelo 4)",
+  "test": [],
+  "desarrollo": [
+    {
+      "pregunta": "Explica por qué el pulmón izquierdo es algo más pequeño que el derecho.",
+      "respuesta_modelo": "Porque el corazón se localiza en la zona izquierda y ocupa parte del espacio."
+    },
+    {
+      "pregunta": "Explica qué función tienen la faringe y la laringe en el aparato respiratorio.",
+      "respuesta_modelo": "La faringe es un conducto común al aparato respiratorio y al digestivo. En la laringe están las cuerdas vocales, que vibran al pasar el aire y producen los sonidos de la voz."
+    },
+    {
+      "pregunta": "Explica qué función tiene la válvula que hay entre cada aurícula y cada ventrículo.",
+      "respuesta_modelo": "Las aurículas se comunican con los ventrículos a través de válvulas, que solo permiten el paso de la sangre de la aurícula al ventrículo."
+    },
+    {
+      "pregunta": "Explica qué función tienen los glóbulos blancos y las plaquetas.",
+      "respuesta_modelo": "Los glóbulos blancos, también llamados leucocitos, son células de defensa: combaten los microorganismos que producen las infecciones. Las plaquetas son fragmentos de células que taponan los vasos sanguíneos cuando se produce una herida, para evitar el sangrado."
+    },
+    {
+      "pregunta": "Explica qué gas contiene sobre todo la sangre que llega desde los pulmones a la aurícula izquierda y por qué.",
+      "respuesta_modelo": "Contiene oxígeno, ya que en los pulmones se produce el intercambio de gases: la sangre capta oxígeno y cede dióxido de carbono."
+    },
+    {
+      "pregunta": "Explica cómo sale la orina del cuerpo desde que se forma en los riñones.",
+      "respuesta_modelo": "La orina se produce constantemente y desciende por los uréteres hasta la vejiga, donde se almacena. Cuando se acumula una cantidad suficiente sentimos ganas de orinar: la vejiga se contrae y se vacía, y la orina sale al exterior por la uretra."
+    },
+    {
+      "pregunta": "Explica qué es el sudor y cuál es su función.",
+      "respuesta_modelo": "El sudor es un líquido que se produce en las glándulas sudoríparas de la piel y que contiene sobre todo agua, pero también sales minerales y sustancias de desecho. Su función principal es regular la temperatura del cuerpo, pero también participa en la excreción al eliminar sustancias de desecho."
+    },
+    {
+      "pregunta": "Explica qué es una droga y a qué aspectos de la salud puede afectar.",
+      "respuesta_modelo": "Las drogas son sustancias que actúan sobre nuestro cerebro y lo alteran, pero también dañan otros órganos, afectando no solo a nuestra salud física, sino también a nuestra salud mental y social."
+    },
+    {
+      "pregunta": "¿Dónde puede acudir una persona que tenga un problema con las drogas?",
+      "respuesta_modelo": "Puede acudir a los adultos en los que confíe o a su médico o médica de atención primaria. También puede buscar ayuda en los Centros de Atención a las Adicciones más cercanos, a través de la web del Plan Nacional sobre Drogas."
+    },
+    {
+      "pregunta": "Cita tres drogas ilegales y explica qué efectos puede tener el cannabis.",
+      "respuesta_modelo": "Drogas ilegales: cocaína, heroína, éxtasis. El cannabis, en forma de marihuana o hachís, afecta al aparato respiratorio y al corazón, y puede desencadenar trastornos mentales o cambios en la conducta, el humor y el rendimiento escolar."
+    }
+  ]
+}

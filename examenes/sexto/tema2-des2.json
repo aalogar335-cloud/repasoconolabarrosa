@@ -1,0 +1,47 @@
+{
+  "id": "tema2-des2",
+  "titulo": "Tema 2: La respiración, la circulación y la excreción (Desarrollo, modelo 2)",
+  "test": [],
+  "desarrollo": [
+    {
+      "pregunta": "Explica dónde y cómo se produce el intercambio de gases.",
+      "respuesta_modelo": "El intercambio de gases se produce en el alveolo. El oxígeno que contiene el aire que llega al alveolo pasa a la sangre, mientras que el dióxido de carbono de la sangre pasa al alveolo y, al espirar, sale al exterior."
+    },
+    {
+      "pregunta": "Explica para qué necesitan las células el oxígeno y de dónde procede el dióxido de carbono.",
+      "respuesta_modelo": "Las células necesitan el oxígeno para poder obtener energía. El dióxido de carbono es una consecuencia de la actividad de las células, y hay que eliminarlo."
+    },
+    {
+      "pregunta": "Explica cómo funciona el corazón y qué hace cada vez que late.",
+      "respuesta_modelo": "El corazón está formado por tejido muscular. Cada vez que late se contrae y se relaja, y bombea sangre para que todas las células reciban el oxígeno y los nutrientes que necesitan."
+    },
+    {
+      "pregunta": "Indica qué tipos de vasos sanguíneos llegan a las aurículas y cuáles salen de los ventrículos.",
+      "respuesta_modelo": "A las aurículas llegan grandes venas: a la aurícula derecha, las venas cavas, y a la aurícula izquierda, las venas pulmonares. De los ventrículos salen grandes arterias: del ventrículo derecho, la arteria pulmonar, y del izquierdo, la arteria aorta."
+    },
+    {
+      "pregunta": "Describe el recorrido de la sangre en la circulación general.",
+      "respuesta_modelo": "Es el recorrido que hace la sangre desde que sale del corazón, cargada de oxígeno, hasta que regresa a él. La sangre rica en oxígeno pasa de la aurícula izquierda al ventrículo izquierdo, que la bombea a la arteria aorta. Desde la aorta se distribuye por arterias cada vez más pequeñas hasta los capilares, donde cede oxígeno y nutrientes a las células y recoge dióxido de carbono y otras sustancias de desecho. De los capilares pasa a las venas, que se unen formando venas cada vez más grandes. Finalmente, las venas cavas llegan a la aurícula derecha con sangre rica en dióxido de carbono."
+    },
+    {
+      "pregunta": "Describe los órganos y los conductos del aparato urinario.",
+      "respuesta_modelo": "Riñones: dos órganos con forma de alubia, en la parte posterior del abdomen, donde se forma la orina. Vejiga urinaria: órgano hueco con forma de bolsa donde se almacena la orina. Uréteres: dos conductos por los que la orina desciende desde cada riñón hasta la vejiga. Uretra: conducto que sale de la vejiga y se comunica con el exterior; la orina sale del cuerpo por su orificio."
+    },
+    {
+      "pregunta": "Explica por qué el aparato respiratorio participa en la excreción.",
+      "respuesta_modelo": "Porque la excreción consiste en la eliminación de sustancias de desecho y, a través del aparato respiratorio, al espirar, se elimina dióxido de carbono, un gas perjudicial para nuestro organismo."
+    },
+    {
+      "pregunta": "Explica qué utilidad tiene ventilar una habitación.",
+      "respuesta_modelo": "Al ventilar un espacio cerrado, el aire se renueva y se reducen las sustancias nocivas y los microorganismos que podemos inhalar al respirar."
+    },
+    {
+      "pregunta": "Explica de qué forma ayuda beber agua a nuestro cuerpo.",
+      "respuesta_modelo": "Beber agua ayuda a eliminar el moco e hidrata las vías respiratorias. Además, favorece la formación de orina."
+    },
+    {
+      "pregunta": "Explica por qué es muy importante evitar que una persona comience a consumir drogas.",
+      "respuesta_modelo": "Porque, además de ser muy perjudiciales, son muy difíciles de dejar, ya que producen adicción."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "tema2-des3",
+  "titulo": "Tema 2: La respiración, la circulación y la excreción (Desarrollo, modelo 3)",
+  "test": [],
+  "desarrollo": [
+    {
+      "pregunta": "Nombra los músculos que participan en los movimientos respiratorios y di dónde se encuentran.",
+      "respuesta_modelo": "Participan el diafragma, que separa el tórax del abdomen; los músculos intercostales, que están entre las costillas, y los músculos del abdomen."
+    },
+    {
+      "pregunta": "Un niño sopla un diente de león. ¿Qué movimiento respiratorio se está produciendo? Describe cómo sucede.",
+      "respuesta_modelo": "Se produce la espiración. El niño expulsa el aire de los pulmones: se reduce el espacio de la caja torácica, los pulmones se comprimen y se expulsa el aire que contenían."
+    },
+    {
+      "pregunta": "Indica qué células de la sangre participan en la función de nutrición y explica por qué.",
+      "respuesta_modelo": "Los glóbulos rojos, porque son los encargados de transportar el oxígeno desde los pulmones hasta las células que lo necesitan."
+    },
+    {
+      "pregunta": "Explica cuál es la función del aparato circulatorio y qué órganos lo forman.",
+      "respuesta_modelo": "Está formado por el corazón, los vasos sanguíneos y la sangre. Su función es transportar y distribuir los nutrientes y el oxígeno a todas las células, y recoger las sustancias de desecho que el organismo necesita eliminar."
+    },
+    {
+      "pregunta": "Ordena el recorrido que hace la sangre en la circulación general con estas palabras: venas cavas, capilares, ventrículo izquierdo, aurícula derecha, venas, aorta, arterias.",
+      "respuesta_modelo": "Ventrículo izquierdo, aorta, arterias, capilares, venas, venas cavas y aurícula derecha."
+    },
+    {
+      "pregunta": "Explica qué significa que la sangre se filtra en el riñón.",
+      "respuesta_modelo": "Significa que el riñón retiene las sustancias de desecho que transporta la sangre y deja pasar las sustancias útiles."
+    },
+    {
+      "pregunta": "Además de por el aparato urinario, ¿por qué otros órganos elimina el cuerpo sustancias de desecho? Explica cómo lo hace cada uno.",
+      "respuesta_modelo": "Por la piel: el sudor contiene agua, sales minerales y sustancias de desecho. Por el aparato respiratorio: al espirar se elimina el dióxido de carbono. Por el hígado: participa en la eliminación de algunas sustancias, como ciertos fármacos, el alcohol y los productos de desecho de los glóbulos rojos, que se expulsan a través de las heces."
+    },
+    {
+      "pregunta": "Explica de qué manera ayuda a la salud aprender a relajarse y a gestionar situaciones difíciles.",
+      "respuesta_modelo": "Aprender a relajarse y a gestionar situaciones difíciles reduce el estrés y protege el corazón."
+    },
+    {
+      "pregunta": "Explica qué medidas de higiene ayudan a prevenir enfermedades.",
+      "respuesta_modelo": "Cepillarse los dientes previene las caries. Lavarse las manos y conservar bien los alimentos evita que se contaminen y produzcan trastornos digestivos."
+    },
+    {
+      "pregunta": "Explica por qué el tabaco y el alcohol se consideran drogas aunque sean legales.",
+      "respuesta_modelo": "Porque son drogas legales responsables de enfermedades muy graves que pueden provocar la muerte. Perjudican nuestra salud y crean adicción."
+    }
+  ]
+}
